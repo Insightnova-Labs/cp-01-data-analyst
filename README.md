@@ -3,16 +3,15 @@
 
 **InsightNova Labs | Learn. Practice. Build.**
 
-Learn data analysis from the fundamentals to advanced
-concepts through practical, step-by-step learning.
-
 ## Roadmap
 
-*Coming soon.*
+![Data Analyst Roadmap](roadmap.png)
+
+[View full-size roadmap](roadmap.png)
 
 ## Table of Contents
 
-*Coming soon.*
+Coming soon.
 
 ---
 
