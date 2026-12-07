@@ -11,7 +11,7 @@
 
 ## Table of Contents
 
-Coming soon.
+[Start Learning — Table of Contents](TABLE-OF-CONTENTS.md)
 
 ---
 
